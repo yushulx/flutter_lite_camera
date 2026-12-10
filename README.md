@@ -102,3 +102,6 @@ if (devices.isNotEmpty) {
 | iOS | Native texture (AVFoundation BGRA) | Latest BGRA pixel buffer | `Info.plist` + `AVCaptureDevice.requestAccess` |
 | Android | `SurfaceTexture` fed by Camera2 | Latest `YUV_420_888` frame, converted to RGB888 | `AndroidManifest.xml` + runtime request |
 | Web | `getUserMedia` video element in a platform view | Snapshot drawn via an `ImageData` pass | Browser prompt (HTTPS required) |
+
+## Tutorial
+[Building flutter_lite_camera: One Camera API for Six Flutter Targets](https://yushulx.me/posts/flutter-lite-camera-one-camera-api-six-targets/)
